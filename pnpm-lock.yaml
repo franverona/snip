@@ -66,8 +66,8 @@ importers:
         specifier: ^9.9.5
         version: 9.9.5(supports-color@7.2.0)
       '@scalar/fastify-api-reference':
-        specifier: ^1.85.0
-        version: 1.85.0
+        specifier: ^1.86.2
+        version: 1.86.2
       '@snip/types':
         specifier: workspace:*
         version: link:../../packages/types
@@ -1367,28 +1367,28 @@ packages:
   '@rolldown/pluginutils@1.0.1':
     resolution: {integrity: sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==}
 
-  '@scalar/client-side-rendering@0.4.25':
-    resolution: {integrity: sha512-KVdzrPswoq5tstjqLkqwotYrvNwP5wJke3RYVxZcssE7Z7OgHsddcHnkMfIJXugNfPfJYGxb/GsmzUIm+2vhnQ==}
+  '@scalar/client-side-rendering@0.4.28':
+    resolution: {integrity: sha512-9ARwNLtOsF+FXfyMCaegV43CibNp8qfpMSMv9Bb6js63ROhDwykizJ1DUfExRGoL1u4UtUf91wpwW1H5QXA6nA==}
     engines: {node: '>=22'}
 
-  '@scalar/fastify-api-reference@1.85.0':
-    resolution: {integrity: sha512-ATwkj1meWkb7KyyVra3x4EJxv8QV6oRn0UO5j0r854hzIZhnKALs2tmf8/mt4xqiVC7RmDtOJ+XRPcptgHGUAA==}
+  '@scalar/fastify-api-reference@1.86.2':
+    resolution: {integrity: sha512-3h+FsyhxL9p2y4bO7/UqIBVSukCH1GDqZXiy0HIYC0iIHyEX1T46436E70oI6gHN6Xpyktaz62Y+cq2JkOucpg==}
     engines: {node: '>=22'}
 
-  '@scalar/helpers@0.20.1':
-    resolution: {integrity: sha512-5Tgfrn5+zqaa/AQy9qiys2s1wvvnGisAvF0eKpszjLnm9trtyUu4PXxlFfpdni8ACLIP+RsS2Gu898DNa93FdA==}
+  '@scalar/helpers@0.21.1':
+    resolution: {integrity: sha512-VrrDzr0hqZbz7MYwCCY98qPb4vYOFVborqqwmyFhtSpM7ETGLzIbyNFCYr9rk8bQvbov0FotiYXgfUBASduGog==}
     engines: {node: '>=22'}
 
-  '@scalar/json-magic@0.23.1':
-    resolution: {integrity: sha512-2cPr8SJkCwq6wDQNYCHRDbWbh3q5aZ4ztg8ezLFSkAbY5CuElku3/og8i9zd2ypRWI3QRDcmIuX/RMPkHWJayQ==}
+  '@scalar/json-magic@0.24.1':
+    resolution: {integrity: sha512-dY6uF3pO1CnxFBaYVj1W/vjJg2PJyZZVqA1TaO8/0VWRU0LCdrVozdloPp/fQr5q3oRjrcjWCiskly/3P1+uGg==}
     engines: {node: '>=22.19.0'}
 
-  '@scalar/schemas@0.21.0':
-    resolution: {integrity: sha512-Qx6xyETewKTbptSDu8a59dgjGnFcXevyXLanp5+r4BEWnLmUrboJNOAe72ZJcuzVpnxX1h5wtC8IeG1P/XN8HA==}
+  '@scalar/schemas@0.22.2':
+    resolution: {integrity: sha512-LWGO/SIpQU5dp+axKRmwvPvGQy1fctiV2JGljnCo+0O86ccKTNcbr6R4atv4VdsR2LLsoNA2HjCcuDmh/KQDGw==}
     engines: {node: '>=22'}
 
-  '@scalar/types@0.33.0':
-    resolution: {integrity: sha512-KpNe/hnNj4R188FYjRCjiV7bDim9x22QVOjwlimQG5A2fWhnyI5wsTO5Ako+zJrDFgX0lf5BpZzuYT7LnsK8HA==}
+  '@scalar/types@0.34.2':
+    resolution: {integrity: sha512-8dLigkQbwngZzClqP7RJngjeF/MpXjqfj/8Cfs3WJClJZcKC1dS1Dq4t00ZRLX5zmSRGAp/DZq9qH5wvVwENgQ==}
     engines: {node: '>=22'}
 
   '@scalar/validation@0.6.9':
@@ -3609,8 +3609,8 @@ packages:
   undici-types@6.21.0:
     resolution: {integrity: sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==}
 
-  undici@8.13.1:
-    resolution: {integrity: sha512-Kt7EaPjh0s93lJH/PmW3d5rhkcpUa6fS3jqZ7+YGxNd9L7Xy/i827xe4C2uhhq+pJebM4tQOl5AgHmW11G5Skg==}
+  undici@8.14.0:
+    resolution: {integrity: sha512-MqM6wqORYo0jb1WFUwFKZTFWFz6VeBMPj9op5Hq+RvlrQjISQCyLEfx5+/iqOLWC/LL1HliJ5t0NP1BgYpXeVQ==}
     engines: {node: '>=22.19.0'}
 
   update-browserslist-db@1.2.3:
@@ -4706,39 +4706,39 @@ snapshots:
 
   '@rolldown/pluginutils@1.0.1': {}
 
-  '@scalar/client-side-rendering@0.4.25':
+  '@scalar/client-side-rendering@0.4.28':
     dependencies:
-      '@scalar/helpers': 0.20.1
-      '@scalar/schemas': 0.21.0
-      '@scalar/types': 0.33.0
+      '@scalar/helpers': 0.21.1
+      '@scalar/schemas': 0.22.2
+      '@scalar/types': 0.34.2
       '@scalar/validation': 0.6.9
 
-  '@scalar/fastify-api-reference@1.85.0':
+  '@scalar/fastify-api-reference@1.86.2':
     dependencies:
-      '@scalar/client-side-rendering': 0.4.25
-      '@scalar/json-magic': 0.23.1
+      '@scalar/client-side-rendering': 0.4.28
+      '@scalar/json-magic': 0.24.1
       fastify-plugin: 6.0.1
       github-slugger: 2.0.0
       yaml: 2.9.1
 
-  '@scalar/helpers@0.20.1': {}
+  '@scalar/helpers@0.21.1': {}
 
-  '@scalar/json-magic@0.23.1':
+  '@scalar/json-magic@0.24.1':
     dependencies:
-      '@scalar/helpers': 0.20.1
+      '@scalar/helpers': 0.21.1
       pathe: 2.0.3
-      undici: 8.13.1
+      undici: 8.14.0
       yaml: 2.9.1
 
-  '@scalar/schemas@0.21.0':
+  '@scalar/schemas@0.22.2':
     dependencies:
-      '@scalar/helpers': 0.20.1
-      '@scalar/types': 0.33.0
+      '@scalar/helpers': 0.21.1
+      '@scalar/types': 0.34.2
       '@scalar/validation': 0.6.9
 
-  '@scalar/types@0.33.0':
+  '@scalar/types@0.34.2':
     dependencies:
-      '@scalar/helpers': 0.20.1
+      '@scalar/helpers': 0.21.1
       nanoid: 6.0.2
       type-fest: 5.10.0
       zod: 4.6.7
@@ -7198,7 +7198,7 @@ snapshots:
 
   undici-types@6.21.0: {}
 
-  undici@8.13.1: {}
+  undici@8.14.0: {}
 
   update-browserslist-db@1.2.3(browserslist@4.28.7):
     dependencies:
